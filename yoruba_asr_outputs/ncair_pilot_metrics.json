@@ -1,0 +1,16 @@
+{
+    "model": "NCAIR1/Yoruba-ASR",
+    "dataset": "google/fleurs",
+    "configuration": "yo_ng",
+    "split": "validation",
+    "pilot_size": 28,
+    "shuffle_seed": 42,
+    "max_duration_seconds": 30,
+    "wer": 0.6304023845007451,
+    "reference_words": 671,
+    "hits": 263,
+    "substitutions": 368,
+    "deletions": 40,
+    "insertions": 15,
+    "total_errors": 423
+}

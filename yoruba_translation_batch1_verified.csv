@@ -1,0 +1,10 @@
+dataset_id,human_decision,human_corrected_english,human_corrected_yoruba,human_review_notes,human_verified
+136,correct,,,Human reviewed and confirmed correct.,True
+1520,correct,,,Human reviewed and confirmed correct.,True
+670,correct,,,Human reviewed and confirmed correct.,True
+1264,needs_correction,,"Tommy Dreamer sọ wípé “Luna ni Ayaba Àṣejù àkọ́kọ́. Òun ni alábòójútó mi àkọ́kọ́. Luna kú ní alẹ́ oṣùpá méjì. Ó yàtọ̀ gan-an, gẹ́gẹ́ bí òun náà. Obìnrin alágbára ni.”",User supplied corrected Yoruba translation.,True
+1196,needs_correction,,"Àwọn Guaraní ni ẹgbẹ́ àwọn ọmọ ìbílẹ̀ tó ṣe pàtàkì jù lọ tí ń gbé ní agbègbè tó jẹ́ apá ìlà-oòrùn Paraguay lónìí. Wọ́n ń gbé ìgbésí ayé àwọn ọdẹ onirìnàjò, tí wọ́n tún ń ṣe iṣẹ́ àgbẹ̀ láti pèsè oúnjẹ fún ara wọn.",User supplied corrected Yoruba translation.,True
+58,misaligned,,"Gẹ́gẹ́ bí Ansa ṣe sọ, ""àwọn ọlọ́pàá ṣàníyàn nípa àwọn ìpànìyàn méjì tí ó kan àwọn olórí ńlá, èyí tí wọ́n bẹ̀rù pé ó lè dá ogun ìdíje ìjọba tí yóò gbóná yanjan sílẹ̀.""",User classified the original pair as misaligned and provided a revised Yoruba translation. Keep excluded from training pending alignment review.,True
+61,correct,,,Human reviewed and confirmed correct.,True
+1044,correct,,,Human reviewed and confirmed correct.,True
+497,correct,,,Human reviewed and confirmed correct.,True

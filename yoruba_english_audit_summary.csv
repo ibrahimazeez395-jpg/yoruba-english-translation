@@ -1,0 +1,6 @@
+quality,pending,retain_provisionally,verify,All
+acceptable,22,0,0,22
+partial,0,15,23,38
+uncertain,0,2,4,6
+weak,0,0,34,34
+All,22,17,61,100

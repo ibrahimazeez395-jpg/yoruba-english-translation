@@ -1,0 +1,3 @@
+model,BLEU,chrF
+facebook/nllb-200-distilled-600M,17.386358921522287,40.8730982671999
+dsfsi/nllb_200_distilled_600m-yor-eng,17.863647558704255,42.05129451268383

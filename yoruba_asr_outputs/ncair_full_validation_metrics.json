@@ -1,0 +1,15 @@
+{
+    "model": "NCAIR1/Yoruba-ASR",
+    "dataset": "google/fleurs",
+    "configuration": "yo_ng",
+    "split": "validation",
+    "recordings": 367,
+    "max_duration_seconds": 30,
+    "wer": 0.6463778493853681,
+    "diagnostic_wer_without_diacritics": 0.3398973624537534,
+    "reference_words": 8379,
+    "hits": 3375,
+    "substitutions": 4593,
+    "deletions": 411,
+    "insertions": 412
+}

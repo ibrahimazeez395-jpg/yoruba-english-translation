@@ -1,0 +1,10 @@
+dataset_id,human_decision,human_corrected_english,human_corrected_yoruba,human_review_notes,human_verified
+1468,correct,,,Human reviewed and confirmed correct.,True
+811,correct,,,Human reviewed and confirmed correct.,True
+1858,correct,,,Human reviewed and confirmed correct.,True
+1993,correct,,,Human reviewed and confirmed correct.,True
+731,correct,,,Human reviewed and confirmed correct.,True
+1952,needs_correction,Anyone who's going to drive at high speed or over mountain passes should consider the possibility of ice or freezing temperatures.,,User supplied corrected English translation. Yoruba correction not supplied.,True
+1788,correct,,,Human reviewed and confirmed correct.,True
+463,correct,,,Human reviewed and confirmed correct.,True
+1958,correct,,,Human reviewed and confirmed correct.,True

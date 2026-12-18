@@ -1,0 +1,10 @@
+dataset_id,human_decision,human_corrected_english,human_corrected_yoruba,human_review_notes,human_verified
+1603,needs_correction,"Aviation accidents are common in Iran, which has a long history of inadequate maintenance for civilian and military use.",,User supplied corrected English translation.,True
+1015,correct,,,Human reviewed and confirmed correct.,True
+1818,minor_issue,,Àwọn ènìyàn lè má ma pé ṣùúrù àti ìmọ̀ jẹ́ ǹkan pàtàkì fún àwọn tó rìnrìn àjò bọ̀ wá sílẹ̀,User supplied corrected Yoruba translation.,True
+855,needs_correction,,"MetroPlus dára kò sí ní èrò púpo nínu ṣùgbọ́n ó wọ́n gan, ṣùgbọ́n owó rẹ́ sì kéré ju tíkẹ́tì mẹ́tírò ní Europe.",User supplied corrected Yoruba translation.,True
+467,correct,,,Human reviewed and confirmed correct.,True
+1170,needs_correction,,A rí ètò ìtọ́jú ọmọ àtọ́ gẹ́gẹ́ bí ibùdó ààbò fún àwọn ọmọdé wọ̀nyí.,User supplied corrected Yoruba translation.,True
+1274,needs_correction,"Despite appearing to be outclassed by their southern counterparts, South Africa are performing better as the competition progresses.",,User supplied corrected English translation.,True
+1790,needs_correction,"His work is renowned, and he is one of the few ""household names"" among philatelists. Some collect his work exclusively.",,User supplied corrected English translation.,True
+1673,needs_correction,,,Correction not supplied yet. Do not use the original pair unchanged for training.,True

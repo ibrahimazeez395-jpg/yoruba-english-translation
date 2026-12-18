@@ -1,0 +1,67 @@
+dataset_id,human_decision,human_corrected_english,human_corrected_yoruba,human_review_notes,human_verified
+136,correct,,,Human reviewed and confirmed correct.,True
+1520,correct,,,Human reviewed and confirmed correct.,True
+670,correct,,,Human reviewed and confirmed correct.,True
+1264,needs_correction,,"Tommy Dreamer sọ wípé “Luna ni Ayaba Àṣejù àkọ́kọ́. Òun ni alábòójútó mi àkọ́kọ́. Luna kú ní alẹ́ oṣùpá méjì. Ó yàtọ̀ gan-an, gẹ́gẹ́ bí òun náà. Obìnrin alágbára ni.”",User supplied corrected Yoruba translation.,True
+1196,needs_correction,,"Àwọn Guaraní ni ẹgbẹ́ àwọn ọmọ ìbílẹ̀ tó ṣe pàtàkì jù lọ tí ń gbé ní agbègbè tó jẹ́ apá ìlà-oòrùn Paraguay lónìí. Wọ́n ń gbé ìgbésí ayé àwọn ọdẹ onirìnàjò, tí wọ́n tún ń ṣe iṣẹ́ àgbẹ̀ láti pèsè oúnjẹ fún ara wọn.",User supplied corrected Yoruba translation.,True
+58,misaligned,,"Gẹ́gẹ́ bí Ansa ṣe sọ, ""àwọn ọlọ́pàá ṣàníyàn nípa àwọn ìpànìyàn méjì tí ó kan àwọn olórí ńlá, èyí tí wọ́n bẹ̀rù pé ó lè dá ogun ìdíje ìjọba tí yóò gbóná yanjan sílẹ̀.""",User classified the original pair as misaligned and provided a revised Yoruba translation. Keep excluded from training pending alignment review.,True
+61,correct,,,Human reviewed and confirmed correct.,True
+1044,correct,,,Human reviewed and confirmed correct.,True
+497,correct,,,Human reviewed and confirmed correct.,True
+1603,needs_correction,"Aviation accidents are common in Iran, which has a long history of inadequate maintenance for civilian and military use.",,User supplied corrected English translation.,True
+1015,correct,,,Human reviewed and confirmed correct.,True
+1818,minor_issue,,Àwọn ènìyàn lè má ma pé ṣùúrù àti ìmọ̀ jẹ́ ǹkan pàtàkì fún àwọn tó rìnrìn àjò bọ̀ wá sílẹ̀,User supplied corrected Yoruba translation.,True
+855,needs_correction,,"MetroPlus dára kò sí ní èrò púpo nínu ṣùgbọ́n ó wọ́n gan, ṣùgbọ́n owó rẹ́ sì kéré ju tíkẹ́tì mẹ́tírò ní Europe.",User supplied corrected Yoruba translation.,True
+467,correct,,,Human reviewed and confirmed correct.,True
+1170,needs_correction,,A rí ètò ìtọ́jú ọmọ àtọ́ gẹ́gẹ́ bí ibùdó ààbò fún àwọn ọmọdé wọ̀nyí.,User supplied corrected Yoruba translation.,True
+1274,needs_correction,"Despite appearing to be outclassed by their southern counterparts, South Africa are performing better as the competition progresses.",,User supplied corrected English translation.,True
+1790,needs_correction,"His work is renowned, and he is one of the few ""household names"" among philatelists. Some collect his work exclusively.",,User supplied corrected English translation.,True
+1673,needs_correction,,,Correction not supplied yet. Do not use the original pair unchanged for training.,True
+1468,correct,,,Human reviewed and confirmed correct.,True
+811,correct,,,Human reviewed and confirmed correct.,True
+1858,correct,,,Human reviewed and confirmed correct.,True
+1993,correct,,,Human reviewed and confirmed correct.,True
+731,correct,,,Human reviewed and confirmed correct.,True
+1952,needs_correction,Anyone who's going to drive at high speed or over mountain passes should consider the possibility of ice or freezing temperatures.,,User supplied corrected English translation. Yoruba correction not supplied.,True
+1788,correct,,,Human reviewed and confirmed correct.,True
+463,correct,,,Human reviewed and confirmed correct.,True
+1958,correct,,,Human reviewed and confirmed correct.,True
+1167,needs_correction,"Their predecessors, the Australopithecus did not walk upright.",,User supplied corrected English translation.,True
+196,correct,,,Human reviewed and confirmed correct.,True
+917,needs_correction,"The translation engines have improved without any doubt, and now often give more or less correct translations (and more seldom gibberish), but some care is due, as they can still make mistakes.",,User supplied corrected English translation.,True
+1345,correct,,,Human reviewed and confirmed correct.,True
+709,correct,,,Human reviewed and confirmed correct.,True
+301,needs_correction,,"Lẹ́yìn ìlànà náà, ìgbìmọ̀ aṣòfin tuntun tí a óò dìbò yàn yóò tún ṣe àyẹ̀wò HJR-3 ní ọdún 2015 tàbí 2016, kí ó lè máa bá ìlànà náà lọ.",User supplied corrected Yoruba translation.,True
+1894,correct,,,Human reviewed and confirmed correct.,True
+82,correct,,,Human reviewed and confirmed correct.,True
+1245,needs_correction,"Blowing or falling snow, or dust or ice on the windshield, can make it difficult to see clearly.",,User supplied corrected English translation.,True
+345,needs_correction,"They are already reporting in English and Japanese, the global organization is launching Spanish, Italian, and Korean-language programs, for television, the web, and mobile devices.",,,True
+338,correct,,,,True
+1484,minor_issue,"Before long, after a thousand or a million years, the population of people will not be similar enough for us to call them the same species.",,,True
+1376,correct,,,,True
+1635,minor_issue,We can start living more friendly to the environment and we can even be activists in order to reduce the future suffering in some degree,,,True
+1914,correct,,,,True
+1120,correct,,,,True
+1031,correct,,,,True
+1714,needs_correction,,A fi rọ́kẹ́ẹ̀tì rán sátẹ́làìtì náà sí ojú òfuurufú. Àwọn onímọ̀ sáyẹ́ǹsì máa ń lo awò awọ̀nàjíjìn ní ojú òfuurufú nítorí pé afẹ́fẹ́ tó yí Ayé ká máa ń da díẹ̀ lára ìmọ́lẹ̀ àti ìríran wa rú.,,True
+632,needs_correction,"In all these threads, understanding the intentions of others is crucial. It allows us to resolve problems that may arise from our interactions with one another.",,,True
+1435,correct,,,,True
+695,correct,,,,True
+392,correct,,,,True
+450,correct,,,,True
+970,correct,,,,True
+1850,correct,,,,True
+235,correct,,,,True
+797,correct,,,,True
+1903,correct,,,,True
+742,correct,,,,True
+1697,correct,,,,True
+158,correct,,,,True
+996,needs_correction,,"Àwọn ilé-iṣẹ́ ọkọ̀ òfúrufú tí ó ń pèsè àwọn nǹkan wọ̀nyí ni Air Canada, Delta Air Lines, Lufthansa fún àwọn ìrìnàjò tí ó bẹ̀rẹ̀ láti orílẹ̀-èdè Amẹ́ríkà tàbí Canada, àti WestJet.",,True
+389,correct,,,,True
+487,correct,,,,True
+737,correct,,,,True
+1324,correct,,,,True
+971,correct,,,,True
+1639,needs_correction,,"Níwọ̀n bí àwọn akẹ́kọ̀ọ́ ti sábà máa ń jẹ́ àwọn olùkà alárìwísí jùlọ, ọ̀ǹkọ̀wé bulọ́ọ̀gù náà máa ń bẹ̀rẹ̀ sí í sapá láti mú ìkọ̀wé rẹ̀ sunwọ̀n sí i, kí ó lè yẹra fún àríwísí.",,True
+899,needs_correction,,"Ó yẹ́ kí gìgísẹ̀ lọlẹ̀, kó sì fẹ̀. Wọn a máa da iyanrìn, òkúta wẹ́wẹ́ tàbí iyọ̀ (calcium chloride) sí ojú ọnà tàbí ipa ẹsẹ̀ ní ọ̀pọ̀ ìgbà láti jẹ́ kí ó dùn ún rìn.",,True

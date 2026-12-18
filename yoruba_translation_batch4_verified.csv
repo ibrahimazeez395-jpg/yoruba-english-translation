@@ -1,0 +1,10 @@
+dataset_id,human_decision,human_corrected_english,human_corrected_yoruba,human_review_notes,human_verified
+1167,needs_correction,"Their predecessors, the Australopithecus did not walk upright.",,User supplied corrected English translation.,True
+196,correct,,,Human reviewed and confirmed correct.,True
+917,needs_correction,"The translation engines have improved without any doubt, and now often give more or less correct translations (and more seldom gibberish), but some care is due, as they can still make mistakes.",,User supplied corrected English translation.,True
+1345,correct,,,Human reviewed and confirmed correct.,True
+709,correct,,,Human reviewed and confirmed correct.,True
+301,needs_correction,,"Lẹ́yìn ìlànà náà, ìgbìmọ̀ aṣòfin tuntun tí a óò dìbò yàn yóò tún ṣe àyẹ̀wò HJR-3 ní ọdún 2015 tàbí 2016, kí ó lè máa bá ìlànà náà lọ.",User supplied corrected Yoruba translation.,True
+1894,correct,,,Human reviewed and confirmed correct.,True
+82,correct,,,Human reviewed and confirmed correct.,True
+1245,needs_correction,"Blowing or falling snow, or dust or ice on the windshield, can make it difficult to see clearly.",,User supplied corrected English translation.,True
